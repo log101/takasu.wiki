@@ -6,7 +6,7 @@
   - Most people either buying or selling
   - People love collecting, our idea is counterintuitive
   - We can extend it as a buy-sell platform
-- [ ] Add trade_items controller
+- [x] Add trade_items controller
 - [ ] Add confirmation and forgot-password mailer
 - [ ] Add Dockerfile
 - [ ] Add manga listing functionality
