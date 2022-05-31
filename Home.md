@@ -7,6 +7,8 @@
   - People love collecting, our idea is counterintuitive
   - We can extend it as a buy-sell platform
 - [x] Add trade_items controller
+- [ ] Run the app on EC2 instance
+- [ ] Learn database configuration
 - [ ] Add confirmation and forgot-password mailer
 - [ ] Add Dockerfile
 - [ ] Add manga listing functionality
